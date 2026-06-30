@@ -1,0 +1,29 @@
+{
+  "name": "web-ui-auto-pom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "login": "mocha tests/specs/login.spec.js --recursive --timeout 60000",
+    "cart": "mocha tests/specs/cart.spec.js --recursive --timeout 60000",
+    "checkout": "mocha tests/specs/checkout.spec.js --recursive --timeout 60000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mndavr/web-ui-auto-POM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mndavr/web-ui-auto-POM/issues"
+  },
+  "homepage": "https://github.com/Mndavr/web-ui-auto-POM#readme",
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "mocha": "^11.7.6",
+    "pixelmatch": "^7.2.0",
+    "pngjs": "^7.0.0",
+    "selenium-webdriver": "^4.45.0"
+  }
+}

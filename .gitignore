@@ -1,0 +1,5 @@
+node_modules/
+visual-current/
+visual-baseline/
+visual-diff/
+screenshot/
